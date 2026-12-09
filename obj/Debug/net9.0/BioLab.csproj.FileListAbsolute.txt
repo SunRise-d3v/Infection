@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\BioLab\bin\Debug\net9.0\BioLab.exe
+C:\Users\User\source\repos\BioLab\bin\Debug\net9.0\BioLab.deps.json
+C:\Users\User\source\repos\BioLab\bin\Debug\net9.0\BioLab.runtimeconfig.json
+C:\Users\User\source\repos\BioLab\bin\Debug\net9.0\BioLab.dll
+C:\Users\User\source\repos\BioLab\bin\Debug\net9.0\BioLab.pdb
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\BioLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\BioLab.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\BioLab.AssemblyInfo.cs
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\BioLab.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\BioLab.dll
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\refint\BioLab.dll
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\BioLab.pdb
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\BioLab.genruntimeconfig.cache
+C:\Users\User\source\repos\BioLab\obj\Debug\net9.0\ref\BioLab.dll
+C:\Users\User\source\repos\BioLab\bin\Debug\net9.0\Source\Spreads.txt
